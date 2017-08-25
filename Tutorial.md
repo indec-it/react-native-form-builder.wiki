@@ -11,3 +11,4 @@ Por supuesto. Para que react-native-form-builder interprete que tipo de pregunta
 ```javascript
 import {types} from 'react-native-form-builder';
 ```
+
