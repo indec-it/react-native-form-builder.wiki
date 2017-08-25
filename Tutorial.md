@@ -24,5 +24,10 @@ const myConstant = [];
 
 Esta línea de código nos dice, "myConstant es una constate que almacena muchas cosas". Siendo "const" un palabra reservada de javascript para la declaración de constantes, "myConstant" siendo el nombre de mi constante, "=" siendo el síbolo para decirle que guardo en mi constante y "[]" siendo el tipo colección.
 
+Lo único que nos falta es decirle a javascript, la estructura que queremos exportar de nuestro .js. Esto lo hacemos de la siguiente manera: 
 
+ ```javascript
+export default myConstant;
+```
 
+### 
