@@ -2,7 +2,7 @@
 
 Aquí encontrará lo que necesita para utilizar el paquete de forma completa.
 
-Secciones:
+## Secciones:
 
 * [Tutorial](https://github.com/indec-it/react-native-form-builder/wiki/Tutorial)
-* [Ejemplos](https://github.com/markdown-it/markdown-it)
+* [Ejemplos](https://github.com/indec-it/react-native-form-builder/wiki/Ejemplos)
