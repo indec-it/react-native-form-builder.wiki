@@ -6,7 +6,7 @@ Sin más introducción, póngase cómodo, que ya comenzamos!
 
 ### ¿Necesito algo?
 
-Por supuesto. Para que react-native-form-builder interprete que tipo de pregunta necesitamos en cada caso, debemos hablarle en un lenguaje que él interprete. Para ello, dentro del paquete están incluidos esos "tipos". Para importarlos debemos escribir la siguiente linea de código en su .js.
+Por supuesto. Para que react-native-form-builder interprete que tipo de pregunta necesitamos en cada caso, debemos hablarle en un lenguaje que él interprete. Para ello, dentro del paquete están incluidos esos "tipos". Para importarlos debemos escribir la siguiente linea de código en su archivo js.
 
 ```javascript
 import {types} from 'react-native-form-builder';
@@ -22,12 +22,19 @@ En este caso necesitamos que este "lugar" pueda almacenar muchas estructuras, po
 const myConstant = [];
 ```
 
-Esta línea de código nos dice, "myConstant es una constate que almacena muchas cosas". Siendo "const" un palabra reservada de javascript para la declaración de constantes, "myConstant" siendo el nombre de mi constante, "=" siendo el síbolo para decirle que guardo en mi constante y "[]" siendo el tipo colección.
+Esta línea de código nos dice, "myConstant es una constate que almacena muchas cosas", y analizada detalladamente sería:
 
-Lo único que nos falta es decirle a javascript, la estructura que queremos exportar de nuestro .js. Esto lo hacemos de la siguiente manera: 
+* "const" un palabra reservada de javascript para la declaración de constantes.
+* "myConstant" el nombre de mi constante.
+* "=" el símbolo para decirle qué guardo en mi constante.
+* "[" el inicio de la colección y "]" el fin de la misma.
+
+Lo único que nos falta es decirle a javascript, la estructura que queremos exportar de nuestro archivo js. Esto lo hacemos de la siguiente manera: 
 
  ```javascript
 export default myConstant;
 ```
 
-### 
+### Ahora si, comencemos
+
+Una vez planteado el ambiente de desarrollo en nuestro archivo, ya podemos comenzar con 
