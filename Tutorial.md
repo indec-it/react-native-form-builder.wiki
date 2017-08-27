@@ -1,6 +1,8 @@
 # Bienvenidos al tutorial de react-native-form-builder!
 
-En esta sección le enseñaremos a crear la estructura, desde cero, necesaria para dibujar las pantallas que necesitamos para nuestros proyectos. También tenemos la intención, de que al terminar este artículo, logre adquirir el "pensamiento" necesario para codificar una pantalla lo más fiel posible a su mockup (diseño de página).
+En esta sección, explicaremos cómo puede crear formularios de una forma muy simple, ¡sin la necesidad de saber de programación!. Detallaremos rigurosamente todo lo que abarca el archivo de desarollo, en su caso ".js". Nuesta intención, es manifestarnos de forma vulgar, sin entrar en términos técnicos, para que todo aquel interesado pueda entender facilmente y que la falta conocimientos infomáticos no sea un inpedimento para su aprendizaje (¡Por lo que no hay escusa que valga!).
+
+Nuestra intensión es que al finalizar este artículo pueda codificar los formularios que necesita para sus proyectos, comunicándose fluidamente con react-native-form-builder. Le enseñaremos las estructuras que interpreta este paquete, con ejemplos, aunque para aquellos que busquen algo mas detallado pueden encontrar en la sección de Ejemplos
 
 Sin más introducción, póngase cómodo, que ya comenzamos!
 
