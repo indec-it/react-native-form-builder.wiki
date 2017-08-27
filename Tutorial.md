@@ -29,12 +29,13 @@ Esta línea de código le dice, "myConstant es una constate que almacena muchas 
 * "=" el símbolo para decirle qué esta guardando en su constante.
 * "[" el inicio de la colección y "]" el fin de la misma.
 
-Lo único que le falta es decirle a javascript, la estructura que quiere exportar de su archivo js. Esto lo hace de la siguiente manera: 
+Lo único que le falta es decirle a javascript, la constante (que contiene nuesta estructura de formulario) que quiere exportar de su archivo js. Esto lo hace de la siguiente manera: 
 
  ```javascript
 export default myConstant;
 ```
 
-### ¿Ya puedo empezar con?
+### ¿Ya puedo comenzar con mi formulario?
 
-Una vez planteado el ambiente de desarrollo en nuestro archivo, ya podemos comenzar con 
+Una vez planteado el ambiente de desarrollo en su archivo, ya puede enfocarse en lo que va a ser la creación de su formulario. Para eso le recomendamos que se olvide de lo que sucede mas allá de los "[]", que envolveran su estructura de formulario, porque no hace falta nada más allí.
+
