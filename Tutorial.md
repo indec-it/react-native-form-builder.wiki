@@ -43,6 +43,7 @@ Anteriormente, explicamos que va manejar una coleccion de estructuras, esto es p
 
  ```javascript
 const myJSON = {
+    id: 1,
     name: 'Ricardo',
     lastName: 'Ruben',
     age: 20,
@@ -70,3 +71,16 @@ const myJSON = {
     }
 };
 ```
+
+Como puede ver nuestro objeto comienza con "{" y termina con "}". Dentro de este tenemos las siguientes etiquetas, que hacen referencia a un campo en específico:
+ 
+* "id", esta etiqueta esta guardando un dato tipo numérico, 1.
+* "name", esta etiqueta esta guardando un dato tipo texto, 'Ricardo'.
+* "lastName", esta etiqueta esta guardando un dato tipo texto, 'Ruben'.
+* "age", esta etiqueta esta guardando un dato tipo numérico, 20.
+* "isDeveloper", esta etiqueta esta guardando un dato tipo booleano, true.
+* "isAnalyst", esta etiqueta esta guardando un dato tipo booleano, false. 
+* "money", esta etiqueta esta guardando un dato tipo numérico, 24145.23.
+* "parents", esta etiqueta esta guardando un dato tipo colección, [{}] (una colección de objetos JSON, aunque puede admitir cualquiera otro tipo de dato).
+* "car", esta etiqueta esta guardando un dato tipo objeto JSON, {} (esto es un objeto dentro de otro, podemos tener infinidades de objetos dentro de otros).
+
