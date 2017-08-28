@@ -42,7 +42,7 @@ Una vez planteado el ambiente de desarrollo en su archivo, ya puede enfocarse en
 Anteriormente, explicamos que va manejar una coleccion de estructuras, esto es porque el paquete funciona con un conjunto de objetos JSON. Estos se ven asi:
 
  ```javascript
-{
+const myJSON = {
     name: 'Ricardo',
     lastName: 'Ruben',
     age: 20,
