@@ -91,4 +91,4 @@ que se encuentre en la última. (Para mas información más detallada y técnica
 
 Los formulario que va a crear, rigen bajo una única arquitectura, la cual es:
 
-##### secciones > filas > preguntas
+##### Secciones -> Filas -> Preguntas ("Colecciones de secciones" que contienen "colecciones de Filas", y que estas, continen "colecciones de preguntas") 
