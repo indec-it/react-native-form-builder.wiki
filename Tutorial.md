@@ -6,7 +6,7 @@ Nuestra intensión es que al finalizar este artículo pueda codificar los formul
 
 Sin más introducción, póngase cómodo, que ya comenzamos!
 
-### Tengo un documento en blanco ¿Qué hago?
+### Ambiente de desarrollo en su archivo .js
 
 Para comenzar, react-native-form-builder necesita interpretar que tipo de pregunta necesita en cada caso, por lo que debe hablarle en un lenguaje que él interprete. Para ello, dentro del paquete están incluidos esos "tipos". Para importarlos debe escribir la siguiente linea de código en su archivo js.
 
@@ -37,7 +37,7 @@ export default myConstant;
 
 Una vez planteado el ambiente de desarrollo en su archivo, ya puede enfocarse en la creación de su formulario.
 
-### La estructura de los formularios
+### Los objetos JSON
 
 Anteriormente, explicamos que va manejar una coleccion de estructuras, esto es porque el paquete funciona con un conjunto de objetos JSON. Estos se ven asi:
 
@@ -85,4 +85,10 @@ Como puede ver nuestro objeto comienza con "{" y termina con "}". Dentro de este
 * "car", esta etiqueta esta guardando un dato tipo objeto JSON, {} (esto es un objeto dentro de otro, podemos tener infinidades de objetos dentro de otros).
 
 Como puede destacar, el signo de asignación que rige es ":" y lo que separa las etiquetas es ",", a excepción de 
-que se encuentre en la última. (Para mas información sobre JSON puede visitar [esta página](http://www.json.org/json-es.html))
+que se encuentre en la última. (Para mas información más detallada y técnica sobre objetos JSON puede visitar [esta página](http://www.json.org/json-es.html)).
+
+### Estructura de los formulario
+
+Los formulario que va a crear, rigen bajo una única arquitectura, la cual es:
+
+##### secciones > filas > preguntas
