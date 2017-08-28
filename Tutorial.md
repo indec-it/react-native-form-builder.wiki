@@ -35,7 +35,38 @@ Lo único que le falta es decirle a javascript, la constante (que contiene nuest
 export default myConstant;
 ```
 
-### ¿Ya puedo comenzar con mi formulario?
+Una vez planteado el ambiente de desarrollo en su archivo, ya puede enfocarse en la creación de su formulario.
 
-Una vez planteado el ambiente de desarrollo en su archivo, ya puede enfocarse en lo que va a ser la creación de su formulario. Para eso le recomendamos que se olvide de lo que sucede mas allá de los "[]", que envolveran su estructura de formulario, porque no hace falta nada más allí.
+### La estructura de los formularios
 
+Anteriormente, explicamos que va manejar una coleccion de estructuras, esto es porque el paquete funciona con un conjunto de objetos JSON. Estos se ven asi:
+
+ ```javascript
+{
+    name: 'Ricardo',
+    lastName: 'Ruben',
+    age: 20,
+    isDeveloper: true,
+    isAnalyst: false,
+    money: 24145.23,
+    parents: [
+        {
+            name: 'Sofía',
+            lastName: 'López',
+            isWork: true,
+            age: 43
+        },
+        {
+            name: 'Miguel',
+            lastName: 'Ruben',
+            isWork: true,
+            age: 45
+        }
+    ],
+    car: {
+        name: 'Toyota 86',
+        color: 'Rojo',
+        wheels: 4
+    }
+};
+```
