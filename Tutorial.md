@@ -84,3 +84,5 @@ Como puede ver nuestro objeto comienza con "{" y termina con "}". Dentro de este
 * "parents", esta etiqueta esta guardando un dato tipo colección, [{}] (una colección de objetos JSON, aunque puede admitir cualquiera otro tipo de dato).
 * "car", esta etiqueta esta guardando un dato tipo objeto JSON, {} (esto es un objeto dentro de otro, podemos tener infinidades de objetos dentro de otros).
 
+Como puede destacar, el signo de asignación que rige es ":" y lo que separa las etiquetas es ",", a excepción de 
+que se encuentre en la última. (Para mas información sobre JSON puede visitar [esta página](http://www.json.org/json-es.html))
